@@ -1,12 +1,29 @@
-# Analysis of Trends in Tennis Data
+# Height and Performance in Men's Tennis
 
-This is a continuous project where I spent my time cleaning data related to tennis player's performace in competitions and their background as well as physical characteristics. 
-I use regression analysis to understand the trends of male tennis player's performace in historical competitions with respect to varying factors. Check out my result in the **notebook** above. 
+Do taller tennis players win more? I looked at men's professional (ATP) matches from 1968 to 2021 to see how height relates to serving, break points and court surface.
 
-![Tennis](images/Tennis.png)
+**[Read the paper (PDF)](Summer%20Rresearch%20Tennis%20%20.pdf)** · **[Open the notebook](Tennis_Data_Analysis.ipynb)**
 
-Here is an exmaple paper of the type of reuslt and historcal analysis that comes form this project:
+## What I found
 
-## Abstract:
+**Top players keep getting taller.** Average height has risen since the late 1970s, to nearly 185 cm.
 
-The constant improvement of the tennis racquet has accelerated the pace of tennis to where 130 mph serves are commonplace. Height has given an edge to the top players who are adapting to this new speed, implementing the serve as a critical part of their game. The purpose of this study was to determine the effect of body height on several performance factors in elite male tennis players. The data used contains all recorded ATP matches from 1968 to 2021. The data set contains crucial performance factors such as 1st serve in, 1st serve won, breakpoints faced, breakpoints saved, etc.. To analyze the data, I used data sets, graphing, and statistical analyses. The results indicated that ranking and serve related match outcomes that exhibit considerable variation according to players’ stature and court surface.
+![Average height of match winners and losers by year](images/height_over_time.png)
+
+**Surface matters.** Grass has the most aces and clay has the fewest. Taller players had the biggest advantage on grass and little or none on clay.
+
+![Average aces by match winners each year on grass, hard and clay courts](images/aces_by_surface.png)
+
+**Height helps up to a point.** Taller winners hit more aces and faced fewer break points, but the gain in aces slowed above about 183 cm. Almost no top players were under 170 cm or over 200 cm.
+
+## Limitations
+
+- These are averages, so they show patterns and don't prove that height causes wins.
+- Early matches have missing data and were left out where incomplete.
+- The data covers men's tennis only.
+
+## Tools and data
+
+Python, pandas, NumPy and Matplotlib. Match data comes from [Jeff Sackmann's tennis_atp](https://github.com/JeffSackmann/tennis_atp).
+
+The notebook is a working notebook, so it also includes some statistics practice.
